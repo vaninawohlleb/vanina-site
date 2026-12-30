@@ -1,0 +1,110 @@
+# Old Webflow addresses and where they go now.
+# One per line: old address, new address, 301 (= moved for good).
+
+# Booking goes to zcal
+/book-me https://zcal.co/i/_YYe4z-S 301
+/book-me/ https://zcal.co/i/_YYe4z-S 301
+/bg/book-me https://zcal.co/i/_YYe4z-S 301
+/bg/book-me/ https://zcal.co/i/_YYe4z-S 301
+
+# Pages that moved or were replaced
+/internation-munch-sofia-bulgaria /bondage-shibari-jams 301
+/internation-munch-sofia-bulgaria/ /bondage-shibari-jams 301
+/bg/internation-munch-sofia-bulgaria /bg/bondage-shibari-jams 301
+/bg/internation-munch-sofia-bulgaria/ /bg/bondage-shibari-jams 301
+/shibari-intensive-weekend-course-expanding-your-rope-skills /intro-to-shibari 301
+/shibari-intensive-weekend-course-expanding-your-rope-skills/ /intro-to-shibari 301
+/bg/shibari-intensive-weekend-course-expanding-your-rope-skills /bg/intro-to-shibari 301
+/bg/shibari-intensive-weekend-course-expanding-your-rope-skills/ /bg/intro-to-shibari 301
+/passionbg-and-vanina-tsoneva-passionbox /passion-box-sensual 301
+/passionbg-and-vanina-tsoneva-passionbox/ /passion-box-sensual 301
+/bg/passionbg-and-vanina-tsoneva-passionbox /passion-box-sensual 301
+/bg/passionbg-and-vanina-tsoneva-passionbox/ /passion-box-sensual 301
+/the-desire-blueprint-a-weekend-for-couples-to-explore-and-share-their-desires /offers#couples 301
+/the-desire-blueprint-a-weekend-for-couples-to-explore-and-share-their-desires/ /offers#couples 301
+/bg/the-desire-blueprint-a-weekend-for-couples-to-explore-and-share-their-desires /bg/offers#couples 301
+/bg/the-desire-blueprint-a-weekend-for-couples-to-explore-and-share-their-desires/ /bg/offers#couples 301
+/low-desire-webinar-free /offers#women 301
+/low-desire-webinar-free/ /offers#women 301
+/bg/low-desire-webinar-free /bg/offers#women 301
+/bg/low-desire-webinar-free/ /bg/offers#women 301
+/classes-courses-events /#events 301
+/classes-courses-events/ /#events 301
+/bg/classes-courses-events /bg#events 301
+/bg/classes-courses-events/ /bg#events 301
+
+# Old pages that go to the home page
+/old-home / 301
+/old-home/ / 301
+/bg/old-home /bg 301
+/bg/old-home/ /bg 301
+/temple / 301
+/temple/ / 301
+/bg/temple /bg 301
+/bg/temple/ /bg 301
+/slow-dating / 301
+/slow-dating/ / 301
+/bg/slow-dating /bg 301
+/bg/slow-dating/ /bg 301
+/free-body-love / 301
+/free-body-love/ / 301
+/bg/free-body-love /bg 301
+/bg/free-body-love/ /bg 301
+/adam-chacksfield-making-love-with-our-shadows / 301
+/adam-chacksfield-making-love-with-our-shadows/ / 301
+/bg/adam-chacksfield-making-love-with-our-shadows /bg 301
+/bg/adam-chacksfield-making-love-with-our-shadows/ /bg 301
+/adam-chacksfields-love-awareness-desire-5-day-retreat-in-bulgaria / 301
+/adam-chacksfields-love-awareness-desire-5-day-retreat-in-bulgaria/ / 301
+/bg/adam-chacksfields-love-awareness-desire-5-day-retreat-in-bulgaria /bg 301
+/bg/adam-chacksfields-love-awareness-desire-5-day-retreat-in-bulgaria/ /bg 301
+/passion-bg-vanina-webinars / 301
+/passion-bg-vanina-webinars/ / 301
+/bg/passion-bg-vanina-webinars /bg 301
+/bg/passion-bg-vanina-webinars/ /bg 301
+/passion-bg-vanina---webinars-thanks / 301
+/passion-bg-vanina---webinars-thanks/ / 301
+/bg/passion-bg-vanina---webinars-thanks /bg 301
+/bg/passion-bg-vanina---webinars-thanks/ /bg 301
+
+# Guides that exist in one language only
+/guides/kak-da-izbirash-i-polzvash-seks-igrachki /bg/guides/kak-da-izbirash-i-polzvash-seks-igrachki 301
+/guides/kak-da-izbirash-i-polzvash-seks-igrachki/ /bg/guides/kak-da-izbirash-i-polzvash-seks-igrachki 301
+/bg/guides/4-keys-to-meeting-your-desire--and-rediscovering-it-if-this-is-what-you-want /guides/4-keys-to-meeting-your-desire--and-rediscovering-it-if-this-is-what-you-want 301
+/bg/guides/4-keys-to-meeting-your-desire--and-rediscovering-it-if-this-is-what-you-want/ /guides/4-keys-to-meeting-your-desire--and-rediscovering-it-if-this-is-what-you-want 301
+/bg/guides/4-types-of-boundaries-for-relationships-during-the-holidays /guides/4-types-of-boundaries-for-relationships-during-the-holidays 301
+/bg/guides/4-types-of-boundaries-for-relationships-during-the-holidays/ /guides/4-types-of-boundaries-for-relationships-during-the-holidays 301
+/bg/guides/what-is-a-sex-and-intimacy-coach /guides/what-is-a-sex-and-intimacy-coach 301
+/bg/guides/what-is-a-sex-and-intimacy-coach/ /guides/what-is-a-sex-and-intimacy-coach 301
+
+# Course pages, freebies and quiz that were removed
+/rediscover-desire-course-materials /offers#women 301
+/rediscover-desire-course-materials/ /offers#women 301
+/bg/rediscover-desire-course-materials /bg/offers#women 301
+/bg/rediscover-desire-course-materials/ /bg/offers#women 301
+/welcome-to-rediscover-desire-10-days /offers#women 301
+/welcome-to-rediscover-desire-10-days/ /offers#women 301
+/bg/welcome-to-rediscover-desire-10-days /bg/offers#women 301
+/bg/welcome-to-rediscover-desire-10-days/ /bg/offers#women 301
+/erotic-breathing-freebie / 301
+/erotic-breathing-freebie/ / 301
+/bg/erotic-breathing-freebie /bg 301
+/bg/erotic-breathing-freebie/ /bg 301
+/loving-and-accepting-your-body / 301
+/loving-and-accepting-your-body/ / 301
+/bg/loving-and-accepting-your-body /bg 301
+/bg/loving-and-accepting-your-body/ /bg 301
+/your-desire-archetype / 301
+/your-desire-archetype/ / 301
+/bg/your-desire-archetype /bg 301
+/bg/your-desire-archetype/ /bg 301
+/cultivating-sensual-awareness-mini-mindful-practices /guides/8-everyday-practices-for-sensual-pleasure 301
+/cultivating-sensual-awareness-mini-mindful-practices/ /guides/8-everyday-practices-for-sensual-pleasure 301
+/bg/cultivating-sensual-awareness-mini-mindful-practices /bg/guides/8-everyday-practices-for-sensual-pleasure 301
+/bg/cultivating-sensual-awareness-mini-mindful-practices/ /bg/guides/8-everyday-practices-for-sensual-pleasure 301
+
+# Awaken Desire is paused. 302 = temporary. Delete these lines when the course is back.
+/rediscover-desire-course /offers#women 302
+/rediscover-desire-course/ /offers#women 302
+/bg/rediscover-desire-course /bg/offers#women 302
+/bg/rediscover-desire-course/ /bg/offers#women 302
